@@ -1,4 +1,20 @@
 - commits:
+    - subject: Separate container and VM runner networks
+      hash: d121aacc7b8f500ebaf913d6bfdfc66ab1ea8221
+      body: |
+        Put the internal container runner and the VM runners on their own
+        networks. Only registry-cache and minio join both.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 0.23.765
+  title: ""
+  date: 2026-11-29T06:25:27.628Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.4.394
       hash: ba674c2b641618183eec775123b28f4fd71a9321
       body: |
