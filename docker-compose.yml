@@ -11,7 +11,7 @@ x-runner-container:
     - /tmp
     - /run
   networks:
-    - runner-network
+    - runner-container-network
   environment:
     ACTIONS_RUNNER_REGISTRATION_SLUG: enterprises/balena
     REGISTRY_MIRRORS: http://registry-cache:5000
@@ -32,7 +32,7 @@ x-runner-vm:
   tmpfs:
     - /tmp
   networks:
-    - runner-network
+    - runner-vm-network
   environment:
     ACTIONS_RUNNER_REGISTRATION_SLUG: enterprises/balena
     REGISTRY_MIRRORS: http://registry-cache:5000
@@ -86,7 +86,8 @@ services:
       - /tmp
       - /run
     networks:
-      - runner-network
+      - runner-container-network
+      - runner-vm-network
     environment:
       # Listen on the default bridge network on port 5000.
       # Do not expose this unsecured port on the host network!
@@ -310,7 +311,8 @@ services:
       timeout: 5s
       retries: 5
     networks:
-      - runner-network
+      - runner-container-network
+      - runner-vm-network
       - minio-network
     volumes:
       - minio-data:/data
@@ -348,6 +350,9 @@ volumes:
   minio-data:
   runner-rootfs-1:
 
+# Keep container and VM runners on separate networks.
+# Only the shared registry-cache and minio services join both.
 networks:
-  runner-network: {}
+  runner-container-network: {}
+  runner-vm-network: {}
   minio-network: {}
