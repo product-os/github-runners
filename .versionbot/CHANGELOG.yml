@@ -1,4 +1,40 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.577
+      hash: c52b1e0d8bb81b41856806d2c1441c2988459dc1
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.576 to 6.12.577
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Run the runner smoke tests in their own job
+              hash: 9aa7c40a8bffde6b0750075a95bd6cfc18b5a7a6
+              body: >
+                Move the test action out of the Flowzone custom action path and
+                run it
+
+                from a caller job on the draft runners, with a read-only token
+                and no
+
+                secrets. The "Runner tests" job reports the overall result.
+              footer:
+                See: https://balena.fibery.io/Work/Improvement/5022
+                see: https://balena.fibery.io/Work/Improvement/5022
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: self-hosted-runners-6.12.577
+          title: ""
+          date: 2026-11-29T06:24:27.830Z
+  version: 0.23.766
+  title: ""
+  date: 2026-11-29T06:47:33.305Z
+- commits:
     - subject: Separate container and VM runner networks
       hash: d121aacc7b8f500ebaf913d6bfdfc66ab1ea8221
       body: |
