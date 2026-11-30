@@ -1,4 +1,71 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.581
+      hash: b2a358fa2de8b30440cf5f22e9e742ff536f5127
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.580 to 6.12.581
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Verify the AWS CLI installer signature
+              hash: 381860a4ef24fbc3f82687bf8d8a17dc91d274cf
+              body: |
+                - Check the installer archive's detached signature against the
+                  committed AWS CLI Team public key, and require the pinned
+                  primary-key fingerprint.
+                - Check that the installed version is the requested version.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Verify the balena-cli download against pinned checksums
+              hash: 4e4ce3892d2427d9041ed6d4393ff968904763ad
+              body: >
+                - Add runner/build/eget-verified, which looks up each asset's
+                SHA-256
+                  in runner/build/checksums.sha256 and passes it to eget
+                  --verify-sha256. It refuses to run without a pinned hash.
+                - Download balena-cli through it.
+
+                - Add a Renovate regex manager (github-release-attachments), so
+                the
+                  hashes move together with the tag bumps.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Install eget with go install at a fixed version
+              hash: 5a8e4dc55f73ecabb584bea74303c5d73088495d
+              body: >
+                The go command verifies the eget module and its dependencies
+                against
+
+                the Go checksum database, so a moved upstream tag cannot change
+                the
+
+                downloader.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: self-hosted-runners-6.12.581
+          title: ""
+          date: 2026-11-30T20:46:04.799Z
+  version: 0.23.770
+  title: ""
+  date: 2026-11-30T21:51:12.194Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.580
       hash: 650e6bede81132b85922a222a946332b6630f925
       body: |
