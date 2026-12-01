@@ -1,4 +1,50 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.587
+      hash: 6ab77e6c6ce6000082a7c38c930061bf951a5cf9
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.585 to 6.12.587
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "dockerd: Drop new inbound connections to nested containers"
+              hash: 2154ca154fb9a526623a5fc3ed09f2a411666476
+              body: >
+                Add iptables rules before dockerd starts so that new connections
+
+                arriving on the runner's own interfaces do not reach nested
+                containers
+
+                or their published ports, over IPv4 or IPv6.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: self-hosted-runners-6.12.587
+          title: ""
+          date: 2026-12-01T18:48:58.301Z
+        - commits:
+            - subject: Update dependency aws/aws-cli to v2.43.1
+              hash: 0bfcf64544998a74979b4e84232b621c49676b0a
+              body: |
+                Update aws/aws-cli from 2.43.0 to 2.43.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.586
+          title: ""
+          date: 2026-12-01T18:13:18.554Z
+  version: 0.23.775
+  title: ""
+  date: 2026-12-01T19:20:56.318Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.585
       hash: 4150dd3149dc0087b52cca10478f58c0d59f3016
       body: |
