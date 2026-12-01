@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.1
+      hash: a94e7a0e959e1a393a9b042eaa18a5b2a4f84a9d
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.0 to 3.5.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "create-tap-up: Limit guest egress to an allow-list"
+              hash: 2e436e3bf32233943a8ba62a652dec2d360b56c2
+              body: >
+                Guest traffic to local networks is now limited to the services
+                in
+
+                GUEST_ALLOWED_SERVICES (default registry-cache:5000 minio:9000),
+                and DNS
+
+                and ping on the TAP address. All service names share one 30
+                second retry
+
+                window at startup. Guest IPv6 is dropped where ip6tables is
+                available.
+
+                Public internet access is unchanged.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: github-runner-vm-3.5.1
+          title: ""
+          date: 2026-12-01T20:08:25.536Z
+  version: 0.23.777
+  title: ""
+  date: 2026-12-01T20:47:40.162Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.0
       hash: 90bf008d13a00443ff0784f84431352078d6f345
       body: |
