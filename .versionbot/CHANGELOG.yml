@@ -1,4 +1,86 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.0
+      hash: 90bf008d13a00443ff0784f84431352078d6f345
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.4.395 to 3.5.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Skip SendEnv and AcceptEnv when SSH_SEND_ENV is unset
+              hash: aa7749db4b5e33639414dea14fb3dbd9bc0899d1
+              body: >
+                An empty SendEnv makes ssh reject the whole config, so guest SSH
+                from
+
+                the container only worked when SSH_SEND_ENV was set.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Run the Firecracker VMM chrooted with an empty environment
+              hash: b8990a23cbf2bf12f0340c8a30f32a30741441cd
+              body: >
+                - Start firecracker with env -i, so it inherits no container
+                  environment.
+                - Chroot it into /srv as the firecracker user. The jail holds
+                only the
+                  binary, config, kernel, initrd, rootfs copy, CPU config and the kvm
+                  and tun device nodes. The default seccomp filter stays on.
+                - Point firecracker.json at the in-jail paths.
+
+                - Check at build time that firecracker runs in an empty chroot
+                as the
+                  firecracker user.
+
+                This uses chroot without mount and pid namespaces, because those
+                need
+
+                CAP_SYS_ADMIN on the runner container.
+              footer:
+                See: https://claude.ai/security/findings/find_019zLPkBUWhmvmyBVyanV7eM
+                see: https://claude.ai/security/findings/find_019zLPkBUWhmvmyBVyanV7eM
+                Change-type: minor
+                change-type: minor
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Keep the root workspace out of the firecracker user's reach
+              hash: b5efe7e22d3245f302246541001887c7ec592274
+              body: >
+                - Make /usr/src/app root-owned and 0700, and stop chowning it to
+                the
+                  firecracker user.
+                - Run confd as root and keep .ssh root-owned.
+
+                - Make /srv root-owned. The VMM reads its config, kernel and
+                initrd
+                  there as root-owned files, and the rootfs copy is the only file it
+                  owns.
+                - Read the guest lsb-release labels as data instead of sourcing
+                it.
+              footer:
+                See: https://claude.ai/security/findings/find_01KqtaBDQf61f3YGrFJ5xfSi
+                see: https://claude.ai/security/findings/find_01KqtaBDQf61f3YGrFJ5xfSi
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: github-runner-vm-3.5.0
+          title: ""
+          date: 2026-12-01T19:16:37.226Z
+  version: 0.23.776
+  title: ""
+  date: 2026-12-01T19:43:32.155Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.587
       hash: 6ab77e6c6ce6000082a7c38c930061bf951a5cf9
       body: |
