@@ -1,4 +1,277 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.2
+      hash: e3ba0de06673758bba5ea1453f0a754d65e0fcc8
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.1 to 3.5.2
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.590
+              hash: e7dcf09389280cad015b6365671b14388edad7da
+              body: >
+                Update ghcr.io/product-os/self-hosted-runners from 6.12.576 to
+                6.12.590
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.43.2
+                      hash: 6377980e28353e4cfb6ecf5f8df118962e049863
+                      body: |
+                        Update aws/aws-cli from 2.43.1 to 2.43.2
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.590
+                  title: ""
+                  date: 2026-12-03T03:11:52.506Z
+                - commits:
+                    - subject: Update mcr.microsoft.com/dotnet/runtime-deps:10.0.15-noble Docker
+                        digest to 29940fa
+                      hash: 504d36a2d93df5a05e0c6ba658c4a1e2f10bcf8e
+                      body: |
+                        Update mcr.microsoft.com/dotnet/runtime-deps
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.589
+                  title: ""
+                  date: 2026-12-03T02:09:27.727Z
+                - commits:
+                    - subject: Update mcr.microsoft.com/dotnet/runtime-deps:10.0.15-noble Docker
+                        digest to 79e0513
+                      hash: b3cecc52ca3c77731ae3409522f9189e3831f132
+                      body: |
+                        Update mcr.microsoft.com/dotnet/runtime-deps
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.588
+                  title: ""
+                  date: 2026-12-02T03:13:26.605Z
+                - commits:
+                    - subject: "dockerd: Drop new inbound connections to nested containers"
+                      hash: 2154ca154fb9a526623a5fc3ed09f2a411666476
+                      body: >
+                        Add iptables rules before dockerd starts so that new
+                        connections
+
+                        arriving on the runner's own interfaces do not reach
+                        nested containers
+
+                        or their published ports, over IPv4 or IPv6.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                  version: self-hosted-runners-6.12.587
+                  title: ""
+                  date: 2026-12-01T18:48:58.301Z
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.43.1
+                      hash: 0bfcf64544998a74979b4e84232b621c49676b0a
+                      body: |
+                        Update aws/aws-cli from 2.43.0 to 2.43.1
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.586
+                  title: ""
+                  date: 2026-12-01T18:13:18.554Z
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.43.0
+                      hash: 259aa396b1fbdb4b692c281b5cea650cf665b01a
+                      body: |
+                        Update aws/aws-cli from 2.42.7 to 2.43.0
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.585
+                  title: ""
+                  date: 2026-12-01T04:06:49.379Z
+                - commits:
+                    - subject: Update Node.js to v24.23.0
+                      hash: 55262327a0635a1878a98fe8190e4983418424ae
+                      body: |
+                        Update node from 24.22.3 to 24.23.0
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.584
+                  title: ""
+                  date: 2026-12-01T03:24:57.052Z
+                - commits:
+                    - subject: Update golang:1.27.4 Docker digest to 6c84d96
+                      hash: 5ac996169f5d9ec9389a47987c2b69ba4926d88f
+                      body: |
+                        Update golang
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.583
+                  title: ""
+                  date: 2026-12-01T02:13:07.775Z
+                - commits:
+                    - subject: Update nginx:1.31.10-alpine Docker digest to 7fc0fb4
+                      hash: 6cce4b639f3e130e409eea2545f1c173948e41bc
+                      body: |
+                        Update nginx
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.582
+                  title: ""
+                  date: 2026-11-30T22:02:35.478Z
+                - commits:
+                    - subject: Verify the AWS CLI installer signature
+                      hash: 381860a4ef24fbc3f82687bf8d8a17dc91d274cf
+                      body: >
+                        - Check the installer archive's detached signature
+                        against the
+                          committed AWS CLI Team public key, and require the pinned
+                          primary-key fingerprint.
+                        - Check that the installed version is the requested
+                        version.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                    - subject: Verify the balena-cli download against pinned checksums
+                      hash: 4e4ce3892d2427d9041ed6d4393ff968904763ad
+                      body: >
+                        - Add runner/build/eget-verified, which looks up each
+                        asset's SHA-256
+                          in runner/build/checksums.sha256 and passes it to eget
+                          --verify-sha256. It refuses to run without a pinned hash.
+                        - Download balena-cli through it.
+
+                        - Add a Renovate regex manager
+                        (github-release-attachments), so the
+                          hashes move together with the tag bumps.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                    - subject: Install eget with go install at a fixed version
+                      hash: 5a8e4dc55f73ecabb584bea74303c5d73088495d
+                      body: >
+                        The go command verifies the eget module and its
+                        dependencies against
+
+                        the Go checksum database, so a moved upstream tag cannot
+                        change the
+
+                        downloader.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                  version: self-hosted-runners-6.12.581
+                  title: ""
+                  date: 2026-11-30T20:46:04.799Z
+                - commits:
+                    - subject: Update dependency balena-io/balena-cli to v25.2.46
+                      hash: 4b36e9ba595b8c9b72fff45b2ac872bafb09ca1b
+                      body: |
+                        Update balena-io/balena-cli from 25.2.45 to 25.2.46
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.580
+                  title: ""
+                  date: 2026-11-30T15:06:08.553Z
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.42.7
+                      hash: 665c002a55803552102665db7fe4e0f2ab4c914e
+                      body: |
+                        Update aws/aws-cli from 2.42.6 to 2.42.7
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.579
+                  title: ""
+                  date: 2026-11-30T08:02:03.459Z
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.42.6
+                      hash: ec6ea3f048a3ed0b4583b24201569286db8fe473
+                      body: |
+                        Update aws/aws-cli from 2.42.5 to 2.42.6
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.578
+                  title: ""
+                  date: 2026-11-29T22:55:52.009Z
+                - commits:
+                    - subject: Run the runner smoke tests in their own job
+                      hash: 9aa7c40a8bffde6b0750075a95bd6cfc18b5a7a6
+                      body: >
+                        Move the test action out of the Flowzone custom action
+                        path and run it
+
+                        from a caller job on the draft runners, with a read-only
+                        token and no
+
+                        secrets. The "Runner tests" job reports the overall
+                        result.
+                      footer:
+                        See: https://balena.fibery.io/Work/Improvement/5022
+                        see: https://balena.fibery.io/Work/Improvement/5022
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                  version: self-hosted-runners-6.12.577
+                  title: ""
+                  date: 2026-11-29T06:24:27.830Z
+          version: github-runner-vm-3.5.2
+          title: ""
+          date: 2026-12-03T04:28:12.892Z
+  version: 0.23.781
+  title: ""
+  date: 2026-12-03T04:50:23.930Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.590
       hash: 6b382406e5497223aa9575ab798a075eaef8a394
       body: |
