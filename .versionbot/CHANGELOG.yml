@@ -1,4 +1,43 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.4
+      hash: 217b6bf605c353945d642e2cc2d5a6ede1c76d90
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.2 to 3.5.4
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update registry Docker tag to v3.1.3
+              hash: 09042520e6abc7a6f6b36f6eb3372cd0d1cf7d01
+              body: |
+                Update registry from 3.1.2 to 3.1.3
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.4
+          title: ""
+          date: 2026-12-04T04:50:53.595Z
+        - commits:
+            - subject: Update alpine Docker tag to v3.25
+              hash: 01162968dccd6a4b02bbdb05e4bade1d8eacbc3e
+              body: |
+                Update alpine from 3.24 to 3.25
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.3
+          title: ""
+          date: 2026-12-04T03:38:00.861Z
+  version: 0.23.784
+  title: ""
+  date: 2026-12-04T05:40:17.643Z
+- commits:
     - subject: Update ghcr.io/balena-io/logs-to-vector Docker tag to v1.10.55
       hash: 6969a7e3bfff6a931c15c1a3705b8d44a10db557
       body: |
