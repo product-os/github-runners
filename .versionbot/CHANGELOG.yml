@@ -1,4 +1,208 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.8
+      hash: d9f6e6d5ede1b5a5bad35cf5fe1577d9d2ff5df0
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.6 to 3.5.8
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.591
+              hash: 85a9f5e30b1892326bb062c2a5bcef57dd287c5d
+              body: >
+                Update ghcr.io/product-os/self-hosted-runners from 6.12.590 to
+                6.12.591
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.43.3
+                      hash: 3497cc4ef5681d17786b7cb318519b1900f85f41
+                      body: |
+                        Update aws/aws-cli from 2.43.2 to 2.43.3
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.591
+                  title: ""
+                  date: 2026-12-04T21:08:55.866Z
+          version: github-runner-vm-3.5.8
+          title: ""
+          date: 2026-12-04T23:27:03.627Z
+        - commits:
+            - subject: Give the firecracker user ownership of the tap device
+              hash: 1f81a893843ed4eb89b77f763bfdd7b34046732f
+              body: >
+                Firecracker runs jailed as the firecracker user with no
+                capabilities.
+
+                Linux ffdf678dd166 ("tun: Require CAP_NET_ADMIN to attach to an
+
+                ownerless device"), in 6.1.193, makes TUNSETIFF on an ownerless
+                tap
+
+                fail with EPERM for that process. This broke the nested KVM test
+                on
+
+                the 6.1.193 guest kernel.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Update ghcr.io/product-os/github-runner-kernel Docker tag to v0.6.34
+              hash: 59381df2242327665b333d6f6533537133253566
+              body: >
+                Update ghcr.io/product-os/github-runner-kernel from 0.6.27 to
+                0.6.34
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Pin the kernel source to a commit
+                      hash: 77453160807ad3ac9f4579a1ac9bd6bbb0e5d856
+                      body: >
+                        Record the commit for each gregkh/linux tag next to
+                        KERNEL_VERSION in
+
+                        the Dockerfile, Makefile and docker-bake.hcl. The build
+                        compares it
+
+                        after the clone and stops before make on a mismatch.
+
+
+                        Renovate now bumps the version and commit together, and
+                        no longer
+
+                        automerges gregkh/linux. The PR body has a kernel.org
+                        check for the
+
+                        reviewer.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                  version: github-runner-kernel-0.6.34
+                  title: ""
+                  date: 2026-11-24T21:53:29.772Z
+                - commits:
+                    - subject: Update debian:bookworm-slim Docker digest to e67eeea
+                      hash: f5a2842842958e331ea9fd6e7e47ebb5fba9e9c5
+                      body: |
+                        Update debian
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: github-runner-kernel-0.6.33
+                  title: ""
+                  date: 2026-11-24T05:48:11.527Z
+                - commits:
+                    - subject: Update dependency gregkh/linux to v6.1.193
+                      hash: 08e0370b17c2020dc538270f0d53bc9844395207
+                      body: |
+                        Update gregkh/linux from 6.1.192 to 6.1.193
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: github-runner-kernel-0.6.32
+                  title: ""
+                  date: 2026-11-23T08:52:05.645Z
+                - commits:
+                    - subject: Update dependency gregkh/linux to v6.1.192
+                      hash: aa3c4270adc7acf76f8f5055dff27f015bb098f7
+                      body: |
+                        Update gregkh/linux from 6.1.191 to 6.1.192
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: github-runner-kernel-0.6.31
+                  title: ""
+                  date: 2026-11-06T18:50:04.712Z
+                - commits:
+                    - subject: Update debian:bookworm-slim Docker digest to 734a72b
+                      hash: 32de1088633b3e56a3c5692107a379fd5c85f74f
+                      body: |
+                        Update debian
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: github-runner-kernel-0.6.30
+                  title: ""
+                  date: 2026-11-05T08:51:32.774Z
+                - commits:
+                    - subject: Let Renovate bump the 6.1 stable kernel version
+                      hash: ccfab0e1b560660bca14c00beb5148073d3dd8ee
+                      body: >
+                        Annotate the KERNEL_VERSION sites in the Dockerfile,
+                        Makefile and
+
+                        docker-bake.hcl so Renovate tracks gregkh/linux tags,
+                        restricted to
+
+                        6.1.x. Patch bumps automerge via the org preset, since
+
+                        github-runner-vm CI boots the kernel before it reaches
+                        the runners.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                  version: github-runner-kernel-0.6.29
+                  title: ""
+                  date: 2026-10-30T14:00:07.060Z
+                - commits:
+                    - subject: Bump kernel to v6.1.191 for CVE-2026-98432
+                      hash: 02ddd85311b7c6a95b8d726addee52ee708365bb
+                      body: >
+                        Picks up 89b5b1eb7d63 ("ipv4: free inet_opt and ireq_opt
+                        after an
+
+                        RCU grace period"), the 6.1.y backport, first released
+                        in 6.1.190.
+
+                        CONFIG_INET=y on both arches, so the runner kernel is
+                        exposed.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: Kyle Harding <kyle@balena.io>
+                        signed-off-by: Kyle Harding <kyle@balena.io>
+                      author: Kyle Harding
+                      nested: []
+                  version: github-runner-kernel-0.6.28
+                  title: ""
+                  date: 2026-10-30T13:06:17.001Z
+          version: github-runner-vm-3.5.7
+          title: ""
+          date: 2026-12-04T22:32:50.006Z
+  version: 0.23.789
+  title: ""
+  date: 2026-12-04T23:40:31.196Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.591
       hash: d4eec14f8dc78df686e627557dba67142a332a11
       body: |
