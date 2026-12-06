@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.9
+      hash: af317678cf0e6a1f86701796a4ae5591a0861ace
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.8 to 3.5.9
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/minio-init Docker tag to v0.1.8
+              hash: f0956e53dab318abbc01f59f510a32f7c27db8e0
+              body: |
+                Update ghcr.io/product-os/minio-init from 0.0.10 to 0.1.8
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.9
+          title: ""
+          date: 2026-12-06T21:48:17.568Z
+  version: 0.23.790
+  title: ""
+  date: 2026-12-06T22:39:09.042Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.8
       hash: d9f6e6d5ede1b5a5bad35cf5fe1577d9d2ff5df0
       body: |
