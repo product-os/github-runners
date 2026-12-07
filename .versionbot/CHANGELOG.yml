@@ -1,4 +1,48 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.592
+      hash: b8d1ba3ceebabeb6171192fcf4b1ebb5a35a97ea
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.591 to 6.12.592
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Move s6-overlay user bundle to user-bundles.d
+              hash: 38f01a7acccfbf32f5ac883b5643be094811816c
+              body: >
+                s6-overlay 3.2.3.2 deprecates defining the user bundles in
+
+                /etc/s6-overlay/s6-rc.d and prints a warning at boot. Move the
+                bundle
+
+                contents to /etc/s6-overlay/user-bundles.d/user, where
+                s6-overlay
+
+                already ships the bundle type file.
+
+
+                Derived images that still add entries under
+                s6-rc.d/user/contents.d
+
+                must move them too. While s6-rc.d/user exists, rc.init skips
+
+                user-bundles.d entirely, so dockerd and runner would not start.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: self-hosted-runners-6.12.592
+          title: ""
+          date: 2026-12-07T22:26:33.275Z
+  version: 0.23.791
+  title: ""
+  date: 2026-12-07T23:44:20.145Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.9
       hash: af317678cf0e6a1f86701796a4ae5591a0861ace
       body: |
