@@ -1,4 +1,41 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.593
+      hash: 1a85f02232fe3591174e0cc223ef0b4edb9f3ad2
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.592 to 6.12.593
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Verify the Node.js download against its release signature
+              hash: 7d48b5712ea19bc602a320dec97bd44d95538c54
+              body: >
+                - Check SHASUMS256.txt against its detached signature from a
+                Node.js
+                  release key. Pin the releasers' primary-key fingerprints, fetch the
+                  keys from nodejs/release-keys, and require a good signature (not
+                  from a revoked or expired key) whose primary key is pinned.
+                - Verify the archive against the SHA-256 that the signed file
+                lists
+                  before extracting it, and check that the installed version is the
+                  requested version.
+                - Apply the 7-day Renovate cooling-off to Node.js releases too.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Claude-Session: https://claude.ai/code/session_0166rPquFeg15etYcD17MeNn
+                claude-session: https://claude.ai/code/session_0166rPquFeg15etYcD17MeNn
+              author: Claude
+              nested: []
+          version: self-hosted-runners-6.12.593
+          title: ""
+          date: 2026-12-08T01:37:21.476Z
+  version: 0.23.792
+  title: ""
+  date: 2026-12-08T02:45:08.936Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.592
       hash: b8d1ba3ceebabeb6171192fcf4b1ebb5a35a97ea
       body: |
