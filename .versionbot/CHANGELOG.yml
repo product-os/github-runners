@@ -1,4 +1,40 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.595
+      hash: f5fdc5802c8828480e1d5263e2ba0045267d141f
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.594 to 6.12.595
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Pin the Docker apt repository signing key
+              hash: c48a99ea9cd2668556e3a2933fb0387fc0653989
+              body: >
+                - Commit Docker's apt signing key (primary fingerprint
+                  9DC858229FC7DD38854AE2D88D81803C0EBFCD88) as runner/build/docker.asc
+                  and dearmor it into /etc/apt/keyrings/docker.gpg, instead of
+                  downloading the key from download.docker.com on every build
+                - apt then only accepts Docker repository metadata signed by
+                that key,
+                  so serving a different key from the download origin no longer works
+              footer:
+                Change-type: patch
+                change-type: patch
+                Claude-Session: https://claude.ai/code/session_0166rPqu44ucHhCYD8TwJ12J
+                claude-session: https://claude.ai/code/session_0166rPqu44ucHhCYD8TwJ12J
+                Signed-off-by: Claude <noreply@anthropic.com>
+                signed-off-by: Claude <noreply@anthropic.com>
+              author: Claude
+              nested: []
+          version: self-hosted-runners-6.12.595
+          title: ""
+          date: 2026-12-08T14:03:06.879Z
+  version: 0.23.794
+  title: ""
+  date: 2026-12-08T14:41:57.798Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.594
       hash: 59504294849394e4021739f4429a538946cbb658
       body: |
