@@ -1,4 +1,90 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.10
+      hash: 21b1260f05f6611d0ea1cf5eee4c28b82adbe51c
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.9 to 3.5.10
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Move host s6 user bundle to user-bundles.d
+              hash: f11d16514329947a7dee6a606ee8e63d6fc3f24f
+              body: >
+                s6-overlay 3.2.3.2 deprecates defining the user bundle in
+                s6-rc.d and
+
+                warns at boot. Service definitions stay in s6-rc.d.
+
+
+                The guest scripts still write the guest bundle under
+                s6-rc.d/user. While
+
+                that directory exists, s6-overlay ignores user-bundles.d
+                entirely, so the
+
+                guest paths have to move in the same change that bumps the
+
+                self-hosted-runners base to a migrated layout.
+              footer:
+                See: https://github.com/just-containers/s6-overlay/blob/v3.2.3.2/CHANGELOG.md
+                see: https://github.com/just-containers/s6-overlay/blob/v3.2.3.2/CHANGELOG.md
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Work around s6-overlay 3.2.3.2 logutil-service newline bug
+              hash: 285be8e2a5e7c89b13d75da46cb2737b2e2b09e6
+              body: >
+                s6-overlay 3.2.3.2 writes container_environment values with a
+                trailing
+
+                newline, so logutil-service hands "1\n" from S6_LOGGING_SCRIPT
+                to s6-log.
+
+                firecracker-log then crash-loops, which drops the guest console
+                and
+
+                breaks update-locks.
+
+
+                Patch logutil-service-main to also split on newlines, like the
+                upstream
+
+                fix. The build fails if the sed stops matching, so drop this
+                once a
+
+                release includes the fix.
+              footer:
+                See: https://github.com/just-containers/s6-overlay/issues/645
+                see: https://github.com/just-containers/s6-overlay/issues/645
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Update dependency just-containers/s6-overlay to v3.2.3.2
+              hash: 6a5d8d5797486ab95e415c51b7addc4cc88789a5
+              body: |
+                Update just-containers/s6-overlay from 3.2.1.0 to 3.2.3.2
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.10
+          title: ""
+          date: 2026-12-08T16:04:45.201Z
+  version: 0.23.796
+  title: ""
+  date: 2026-12-08T17:41:51.171Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.596
       hash: 0dcc3086965bc16e729dc3805253cf8709774ba4
       body: |
