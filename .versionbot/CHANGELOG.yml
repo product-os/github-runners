@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.596
+      hash: 0dcc3086965bc16e729dc3805253cf8709774ba4
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.595 to 6.12.596
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update dependency balena-io/balena-cli to v25.3.1
+              hash: a4664c4094885abe39e2427ad6d188d1136b06a5
+              body: |
+                Update balena-io/balena-cli from 25.3.0 to 25.3.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.596
+          title: ""
+          date: 2026-12-08T15:58:55.480Z
+  version: 0.23.795
+  title: ""
+  date: 2026-12-08T16:51:56.619Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.595
       hash: f5fdc5802c8828480e1d5263e2ba0045267d141f
       body: |
