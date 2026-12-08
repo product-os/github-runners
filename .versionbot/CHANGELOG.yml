@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.600
+      hash: 974e3d975f56b7de7a84e6febcb325f58c603c31
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.599 to 6.12.600
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update dependency aws/aws-cli to v2.43.5
+              hash: 761ec767921a05742ad88153bfe5d1712c61a1ae
+              body: |
+                Update aws/aws-cli from 2.43.4 to 2.43.5
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.600
+          title: ""
+          date: 2026-12-08T21:04:01.270Z
+  version: 0.23.800
+  title: ""
+  date: 2026-12-08T21:43:44.607Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.599
       hash: cec4621c15dacb3b487a055b533b33d709fde27c
       body: |
