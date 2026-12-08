@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.11
+      hash: e941717e5eddc3d505d59fb058d6d82089a12d49
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.10 to 3.5.11
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Move guest s6 user bundle to user-bundles.d and bump
+                self-hosted-runners to 6.12.596
+              hash: b421ce680c1badb5332e02e60bc616c6e3243afe
+              body: >
+                self-hosted-runners moved its guest bundle to user-bundles.d.
+                While
+
+                s6-rc.d/user exists s6-overlay skips user-bundles.d, so our sshd
+                entry
+
+                would boot sshd alone and silently drop dockerd and the runner.
+                The
+
+                bump and the path moves have to land together.
+              footer:
+                See: https://github.com/product-os/self-hosted-runners/pull/1420
+                see: https://github.com/product-os/self-hosted-runners/pull/1420
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: github-runner-vm-3.5.11
+          title: ""
+          date: 2026-12-08T21:42:13.622Z
+  version: 0.23.801
+  title: ""
+  date: 2026-12-08T22:43:06.775Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.600
       hash: 974e3d975f56b7de7a84e6febcb325f58c603c31
       body: |
