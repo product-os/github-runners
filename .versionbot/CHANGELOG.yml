@@ -1,4 +1,31 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.603
+      hash: e512a0f88d4c9bdafb4c76e55ab6d7aadf4ee102
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.602 to 6.12.603
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update mcr.microsoft.com/dotnet/runtime-deps Docker tag to v10.0.16
+              hash: eafb075ab18baafc448a5bf94daa514664cef420
+              body: >
+                Update mcr.microsoft.com/dotnet/runtime-deps from 10.0.15 to
+                10.0.16
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.603
+          title: ""
+          date: 2026-12-09T03:01:26.432Z
+  version: 0.23.806
+  title: ""
+  date: 2026-12-09T03:53:45.671Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.602
       hash: a484123af0b7d09b5cdfd29e3e4b255595e691a1
       body: |
