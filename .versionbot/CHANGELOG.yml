@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.605
+      hash: 86b999ee42f4096d0ed2dadbcd21a11dcee61035
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.604 to 6.12.605
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update curlimages/curl Docker tag to v8.24.0
+              hash: 56e8bba5c5d5111090c371371eba28e1a7b42473
+              body: |
+                Update curlimages/curl from 8.23.0 to 8.24.0
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.605
+          title: ""
+          date: 2026-12-09T12:00:55.702Z
+  version: 0.23.808
+  title: ""
+  date: 2026-12-09T13:47:08.609Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.604
       hash: a7ada89c7f3bd060701213bc74ee0c2b2b77a561
       body: |
