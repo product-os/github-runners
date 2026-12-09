@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.604
+      hash: a7ada89c7f3bd060701213bc74ee0c2b2b77a561
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.603 to 6.12.604
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update dependency kubernetes/kubernetes to v1.37.4
+              hash: 519ffce9a6fd06352695bcec586dd3c93c8e9b76
+              body: |
+                Update kubernetes/kubernetes from 1.37.3 to 1.37.4
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.604
+          title: ""
+          date: 2026-12-09T04:10:27.358Z
+  version: 0.23.807
+  title: ""
+  date: 2026-12-09T04:47:14.871Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.603
       hash: e512a0f88d4c9bdafb4c76e55ab6d7aadf4ee102
       body: |
