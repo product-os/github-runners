@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.608
+      hash: ecb781e71f5ef219605c03f8a163962fd037a5eb
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.607 to 6.12.608
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update moby/buildkit Docker tag to v0.35.2
+              hash: e05c2024380cb05ed070c0555c5f2adbe9c8bb9f
+              body: |
+                Update moby/buildkit from 0.35.1 to 0.35.2
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.608
+          title: ""
+          date: 2026-12-10T17:18:36.460Z
+  version: 0.23.812
+  title: ""
+  date: 2026-12-10T17:46:17.238Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.607
       hash: 942c1344003660670da91d61b81011fe2070f4c6
       body: |
