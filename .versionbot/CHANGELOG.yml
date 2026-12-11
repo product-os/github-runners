@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.17
+      hash: 468823af438a4e2aadb895793586a14cbf3dbdfe
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.16 to 3.5.17
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.612
+              hash: 6a2dcfae4263068dee6c080e83493c72acaf7526
+              body: >
+                Update ghcr.io/product-os/self-hosted-runners from 6.12.611 to
+                6.12.612
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update hello-world:latest Docker digest to 8c1bdbe
+                      hash: 462f1d7ec3c72d6e7c1464dd7972cd31cf0df67c
+                      body: |
+                        Update hello-world
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.612
+                  title: ""
+                  date: 2026-12-11T05:01:03.302Z
+          version: github-runner-vm-3.5.17
+          title: ""
+          date: 2026-12-11T06:17:51.650Z
+  version: 0.23.820
+  title: ""
+  date: 2026-12-11T07:44:39.391Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.613
       hash: 13748107054265800e3c9d9d89231464d1ee9814
       body: |
