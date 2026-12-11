@@ -1,4 +1,175 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.16
+      hash: 168ec0ee0036412ae567d833402cffed9a728ef7
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.15 to 3.5.16
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.611
+              hash: 79983dc1b2473dc6ac7d1a446b9f6ef74f928842
+              body: >
+                Update ghcr.io/product-os/self-hosted-runners from 6.12.600 to
+                6.12.611
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update dependency cli/cli to v2.106.1
+                      hash: fa5de0a2be6ffb1266e0ec99b9f7c3827cffcd69
+                      body: |
+                        Update cli/cli from 2.106.0 to 2.106.1
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.611
+                  title: ""
+                  date: 2026-12-11T01:26:32.164Z
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.43.7
+                      hash: bd6b20afea0834dc4e6a900809c2846c674225d1
+                      body: |
+                        Update aws/aws-cli from 2.43.6 to 2.43.7
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.610
+                  title: ""
+                  date: 2026-12-10T20:57:41.216Z
+                - commits:
+                    - subject: Update dependency actions/runner-container-hooks to v0.9.0
+                      hash: b1935d3d20541874b17f4c8ca0715a1fd8c67855
+                      body: >
+                        Update actions/runner-container-hooks from 0.8.1 to 0.9.0
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.609
+                  title: ""
+                  date: 2026-12-10T18:04:54.594Z
+                - commits:
+                    - subject: Update moby/buildkit Docker tag to v0.35.2
+                      hash: e05c2024380cb05ed070c0555c5f2adbe9c8bb9f
+                      body: |
+                        Update moby/buildkit from 0.35.1 to 0.35.2
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.608
+                  title: ""
+                  date: 2026-12-10T17:18:36.460Z
+                - commits:
+                    - subject: Update nginx Docker tag to v1.31.11
+                      hash: d75ca32982499579152b8cbafede55b9fb0beb09
+                      body: |
+                        Update nginx from 1.31.10 to 1.31.11
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.607
+                  title: ""
+                  date: 2026-12-09T23:55:30.519Z
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.43.6
+                      hash: bd347454a8d78c0cb92dd9376504d9a74d408c15
+                      body: |
+                        Update aws/aws-cli from 2.43.5 to 2.43.6
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.606
+                  title: ""
+                  date: 2026-12-09T20:59:42.248Z
+                - commits:
+                    - subject: Update curlimages/curl Docker tag to v8.24.0
+                      hash: 56e8bba5c5d5111090c371371eba28e1a7b42473
+                      body: |
+                        Update curlimages/curl from 8.23.0 to 8.24.0
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.605
+                  title: ""
+                  date: 2026-12-09T12:00:55.702Z
+                - commits:
+                    - subject: Update dependency kubernetes/kubernetes to v1.37.4
+                      hash: 519ffce9a6fd06352695bcec586dd3c93c8e9b76
+                      body: |
+                        Update kubernetes/kubernetes from 1.37.3 to 1.37.4
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.604
+                  title: ""
+                  date: 2026-12-09T04:10:27.358Z
+                - commits:
+                    - subject: Update mcr.microsoft.com/dotnet/runtime-deps Docker tag to v10.0.16
+                      hash: eafb075ab18baafc448a5bf94daa514664cef420
+                      body: >
+                        Update mcr.microsoft.com/dotnet/runtime-deps from
+                        10.0.15 to 10.0.16
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.603
+                  title: ""
+                  date: 2026-12-09T03:01:26.432Z
+                - commits:
+                    - subject: Update golang:1.27.5 Docker digest to 6db9523
+                      hash: 2c1a97b8b64dbdd85b6d867f51fc61e1db4fe8c5
+                      body: |
+                        Update golang
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.602
+                  title: ""
+                  date: 2026-12-09T01:57:33.525Z
+                - commits:
+                    - subject: Update hello-world:latest Docker digest to d773b30
+                      hash: ee050a3695662ebbdc831543d16cb9f50fdc5636
+                      body: |
+                        Update hello-world
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.601
+                  title: ""
+                  date: 2026-12-09T01:14:44.471Z
+          version: github-runner-vm-3.5.16
+          title: ""
+          date: 2026-12-11T04:15:50.687Z
+  version: 0.23.818
+  title: ""
+  date: 2026-12-11T04:48:01.242Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.15
       hash: 64264039c23d48386c5fafb505462b2c92b7ced5
       body: |
