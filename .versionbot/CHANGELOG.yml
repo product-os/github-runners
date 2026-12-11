@@ -1,4 +1,70 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.19
+      hash: 6a1969aa828a6d320096fab39023fc02e5f981bb
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.18 to 3.5.19
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.615
+              hash: ff5b4278bda2a084044eae97c2ce31dd5527720b
+              body: >
+                Update ghcr.io/product-os/self-hosted-runners from 6.12.612 to
+                6.12.615
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update dependency balena-io/balena-cli to v25.3.2
+                      hash: 3bb122b2573f478577f28281b37700aed97af7df
+                      body: |
+                        Update balena-io/balena-cli from 25.3.1 to 25.3.2
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.615
+                  title: ""
+                  date: 2026-12-11T11:58:57.365Z
+                - commits:
+                    - subject: Update golang:1.27.5 Docker digest to 69a6673
+                      hash: 7eb3aac12d91e9717d32f399e87a6508c0c65c00
+                      body: |
+                        Update golang
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.614
+                  title: ""
+                  date: 2026-12-11T10:58:39.248Z
+                - commits:
+                    - subject: Update golang:1.27.5 Docker digest to 1369415
+                      hash: bc6f9026cf1dbfe79f5883dbc4bf9dd3f24881f7
+                      body: |
+                        Update golang
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.613
+                  title: ""
+                  date: 2026-12-11T05:58:03.224Z
+          version: github-runner-vm-3.5.19
+          title: ""
+          date: 2026-12-11T13:32:21.116Z
+  version: 0.23.824
+  title: ""
+  date: 2026-12-11T14:44:11.491Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.615
       hash: c601cad7d8600f1a6ca0f5033ec483f6f81c17a1
       body: |
