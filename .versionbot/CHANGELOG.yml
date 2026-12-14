@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.617
+      hash: 56cf5d9f2e906d098af990a4b7a583137fb33b8f
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.616 to 6.12.617
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update nginx:1.31.11-alpine Docker digest to 25a0ee1
+              hash: 8e5ad6f4dfbfd09d06f6d51a38af0fcda5733f94
+              body: |
+                Update nginx
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.617
+          title: ""
+          date: 2026-12-14T03:06:45.338Z
+  version: 0.23.828
+  title: ""
+  date: 2026-12-14T03:49:27.588Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.616
       hash: 4ae4c657318e3d49d4272986cb070c22f7b8a1f9
       body: |
