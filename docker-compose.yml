@@ -109,6 +109,10 @@ services:
       # https://github.com/open-telemetry/opentelemetry-go-contrib/issues/5194
       OTEL_TRACES_EXPORTER: none
 
+  # The sidecars tag-sidecar and upsert-dns ignore VERBOSE.
+  # Set SIDECAR_DEBUG to true (fleet, device or service variable) to trace their scripts.
+  # Credentials reach curl on stdin, so the trace does not print them.
+
   # tag devices
   tag-sidecar:
     image: bash:alpine3.14@sha256:f34654f94d3d227b7a19e2e8156c8ac7e68f45639d67ba8acee87c18f54261ca
@@ -118,7 +122,11 @@ services:
       - |
           set -eu
 
-          [[ "${VERBOSE:-false}" =~ on|On|Yes|yes|true|True ]] && set -x
+          case ${SIDECAR_DEBUG,,} in
+            true|1|y|yes|on)
+              set -x
+              ;;
+          esac
 
           [[ $ENABLED == 'true' ]] || exit
 
@@ -126,33 +134,35 @@ services:
               curl --fail --silent --retry 3 --connect-timeout 3 --compressed "$@"
           }
 
+          # The credentials reach curl on stdin as a config file, so xtrace does not print them.
+          balena_api() {
+              jq -rn '"header = \("Authorization: Bearer " + env.BALENA_API_KEY | @json)"' \
+                | curl_with_opts --config - -H "Content-Type: application/json" "$@"
+          }
+
           function get_robot() {
-              local robot_json
-              robot_json="$(curl_with_opts -u "${ROBOT_USER}:${ROBOT_PASS}" "${ROBOT_API}")"
-              echo "${robot_json}"
+              jq -rn '"user = \(env.ROBOT_USER + ":" + env.ROBOT_PASS | @json)"' \
+                | curl_with_opts --config - "${ROBOT_API}"
           }
 
           which curl || apk add curl --no-cache
           which jq || apk add jq --no-cache
 
-          device_id="$(curl_with_opts \
-            "${BALENA_API_URL}/v6/device?\$filter=uuid%20eq%20'${BALENA_DEVICE_UUID}'" \
-            -H "Content-Type: application/json" \
-            -H "Authorization: Bearer ${BALENA_API_KEY}" | jq -r .d[].id)"
+          device_id="$(balena_api \
+            "${BALENA_API_URL}/v6/device?\$filter=uuid%20eq%20'${BALENA_DEVICE_UUID}'" | jq -r .d[].id)"
 
           myip="$(curl_with_opts https://ipinfo.io/ip)"
 
           flat_json="$(get_robot | jq -rc --arg ip "${myip}" '.[].server | select(.server_ip==$ip)' | sed 's/"/\\"/g')"
 
           if [[ -n $flat_json ]]; then
-              curl_with_opts "${BALENA_API_URL}/v6/device_tag" \
-                -H "Content-Type: application/json" \
-                -H "Authorization: Bearer ${BALENA_API_KEY}" \
+              balena_api "${BALENA_API_URL}/v6/device_tag" \
                 --data "{\"device\":\"${device_id}\",\"tag_key\":\"hetzner-robot\",\"value\":\"${flat_json}\"}"
           fi
 
     environment:
       ENABLED: true
+      SIDECAR_DEBUG: false
       ROBOT_API: https://robot-ws.your-server.de/server
     labels:
       io.balena.features.balena-api: '1'
@@ -166,7 +176,7 @@ services:
       CLOUDFLARE_DNS_ZONE: product-os.io
       SUBDOMAIN: runners
       ENABLED: true
-      VERBOSE: false
+      SIDECAR_DEBUG: false
     entrypoint: ["/usr/local/bin/bash", "-c"]
     command:
       - |
@@ -180,7 +190,7 @@ services:
               ;;
           esac
 
-          case ${VERBOSE,,} in
+          case ${SIDECAR_DEBUG,,} in
             true|1|y|yes|on)
               set -x
               ;;
@@ -192,6 +202,12 @@ services:
             curl --fail --silent --retry 3 --connect-timeout 3 --compressed "$@"
           }
 
+          # The token reaches curl on stdin as a config file, so xtrace does not print it.
+          cf_api() {
+            jq -rn '"header = \("Authorization: Bearer " + env.CLOUDFLARE_API_TOKEN | @json)"' \
+              | curl_with_opts --config - -H "Content-Type:application/json" "$@"
+          }
+
           put_dns_record() {
             local _zone_id="${1}"
             local _type="${2:-A}"
@@ -199,9 +215,7 @@ services:
             local _content="${4}"
             local _comment="${5:-Added by upsert-dns for remote ${SUBDOMAIN}}"
 
-            curl_with_opts "https://api.cloudflare.com/client/v4/zones/${_zone_id}/dns_records" \
-                -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
-                -H "Content-Type:application/json" \
+            cf_api "https://api.cloudflare.com/client/v4/zones/${_zone_id}/dns_records" \
                 --data "{\"type\":\"${_type}\",\"name\":\"${_name}\",\"content\":\"${_content}\",\"ttl\":120,\"priority\":10,\"proxied\":false,\"comment\":\"${_comment}\"}"
           }
 
@@ -217,13 +231,8 @@ services:
             exit 1
           fi
 
-          if curl_with_opts "https://api.cloudflare.com/client/v4/user/tokens/verify" \
-            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
-            -H "Content-Type:application/json"; then
-
-              zone_id="$(curl_with_opts "https://api.cloudflare.com/client/v4/zones?name=${CLOUDFLARE_DNS_ZONE}&status=active" \
-                -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
-                -H "Content-Type:application/json" | jq -r '.result[].id')"
+          if cf_api "https://api.cloudflare.com/client/v4/user/tokens/verify"; then
+              zone_id="$(cf_api "https://api.cloudflare.com/client/v4/zones?name=${CLOUDFLARE_DNS_ZONE}&status=active" | jq -r '.result[].id')"
           fi
 
           if [[ -z "${zone_id}" ]]; then
