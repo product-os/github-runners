@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1
+      hash: b6b93ca8e54dc911a4e2e1105e48c7691fa82f2e
+      body: |
+        Update igorshubovych/markdownlint-cli from 0.50.0 to 0.50.1
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.830
+  title: ""
+  date: 2026-12-15T01:06:37.396Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.619
       hash: 6f352e8b4cc658358006a922955431d98b108fe1
       body: |
