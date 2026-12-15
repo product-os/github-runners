@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.620
+      hash: 2c7460e01dcc67a20c9bc78ee6c72347e72e549f
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.619 to 6.12.620
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1
+              hash: 4204209f911d581e4147554858722ad70e3b47ef
+              body: |
+                Update igorshubovych/markdownlint-cli from 0.50.0 to 0.50.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.620
+          title: ""
+          date: 2026-12-15T01:22:06.571Z
+  version: 0.23.832
+  title: ""
+  date: 2026-12-15T02:48:37.996Z
+- commits:
     - subject: Update pre-commit hook crate-ci/typos to v1.53.0
       hash: 4edb79f50cbf309e1bcea12cf5c68ccc96cc98d4
       body: |
