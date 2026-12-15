@@ -115,7 +115,7 @@ services:
 
   # tag devices
   tag-sidecar:
-    image: bash:alpine3.14@sha256:f34654f94d3d227b7a19e2e8156c8ac7e68f45639d67ba8acee87c18f54261ca
+    image: bash:alpine3.22@sha256:84e9597a44c52678823f5292b595004b0bccc722092b0764cb4269e2859f540a
     restart: no
     entrypoint: ["/usr/local/bin/bash", "-c"]
     command:
