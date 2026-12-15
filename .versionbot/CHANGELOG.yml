@@ -1,4 +1,71 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.24
+      hash: 5e0239150d979cf99c50617c6e784d1a178028c5
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.22 to 3.5.24
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1
+              hash: 7017ba5b7a5c83ae8bad0466866184f507e13fe0
+              body: |
+                Update igorshubovych/markdownlint-cli from 0.50.0 to 0.50.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.24
+          title: ""
+          date: 2026-12-15T22:16:40.009Z
+        - commits:
+            - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.623
+              hash: dce96eff19c14dde299a9b165125574f7eda53ed
+              body: >
+                Update ghcr.io/product-os/self-hosted-runners from 6.12.621 to
+                6.12.623
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update dependency powershell/powershell to v7.7.1
+                      hash: b3bfa9f89388c5aa308268ad33938c88cf90f7b9
+                      body: |
+                        Update powershell/powershell from 7.7.0 to 7.7.1
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.623
+                  title: ""
+                  date: 2026-12-15T20:07:48.498Z
+                - commits:
+                    - subject: Update mcr.microsoft.com/dotnet/runtime-deps:10.0.16-noble Docker
+                        digest to 4be5cb9
+                      hash: 93d9dcee755d47cb4975a9c7b6d99a184f40eef2
+                      body: |
+                        Update mcr.microsoft.com/dotnet/runtime-deps
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.622
+                  title: ""
+                  date: 2026-12-15T13:16:03.127Z
+          version: github-runner-vm-3.5.23
+          title: ""
+          date: 2026-12-15T21:29:06.179Z
+  version: 0.23.839
+  title: ""
+  date: 2026-12-15T22:44:35.675Z
+- commits:
     - subject: Update balena/cert-manager Docker tag to v0.5.8
       hash: 721e61098183b1bd07d98029244d3dfeb97f9a88
       body: |
