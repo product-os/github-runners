@@ -1,4 +1,111 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.22
+      hash: 040f53fcaefcc59c3e9f470b5496101d4e28c8b2
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.21 to 3.5.22
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.621
+              hash: 9289c1c607908c206b5270d20e18189499cc262d
+              body: >
+                Update ghcr.io/product-os/self-hosted-runners from 6.12.615 to
+                6.12.621
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update dependency balena-io/balena-cli to v25.3.3
+                      hash: 1c0d6c6b4bd37b7529be6c51bee78ebaac1509ae
+                      body: |
+                        Update balena-io/balena-cli from 25.3.2 to 25.3.3
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.621
+                  title: ""
+                  date: 2026-12-15T12:15:57.425Z
+                - commits:
+                    - subject: Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1
+                      hash: 4204209f911d581e4147554858722ad70e3b47ef
+                      body: >
+                        Update igorshubovych/markdownlint-cli from 0.50.0 to
+                        0.50.1
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.620
+                  title: ""
+                  date: 2026-12-15T01:22:06.571Z
+                - commits:
+                    - subject: Update dependency aws/aws-cli to v2.44.0
+                      hash: 79bb75aa616e41ab452558f75fa731b7dcdc8f55
+                      body: |
+                        Update aws/aws-cli from 2.43.7 to 2.44.0
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.619
+                  title: ""
+                  date: 2026-12-14T20:56:04.879Z
+                - commits:
+                    - subject: Update mcr.microsoft.com/dotnet/runtime-deps:10.0.16-noble Docker
+                        digest to e60a649
+                      hash: 798c62ed52c883121c68dd937a33d772898c285f
+                      body: |
+                        Update mcr.microsoft.com/dotnet/runtime-deps
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.618
+                  title: ""
+                  date: 2026-12-14T14:02:40.693Z
+                - commits:
+                    - subject: Update nginx:1.31.11-alpine Docker digest to 25a0ee1
+                      hash: 8e5ad6f4dfbfd09d06f6d51a38af0fcda5733f94
+                      body: |
+                        Update nginx
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.617
+                  title: ""
+                  date: 2026-12-14T03:06:45.338Z
+                - commits:
+                    - subject: Update Node.js to v24.24.0
+                      hash: 81dd540b9380d4c1c2bddefd153df654a95c6b67
+                      body: |
+                        Update node from 24.23.0 to 24.24.0
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: self-hosted-runners-6.12.616
+                  title: ""
+                  date: 2026-12-14T01:38:57.650Z
+          version: github-runner-vm-3.5.22
+          title: ""
+          date: 2026-12-15T13:29:31.187Z
+  version: 0.23.835
+  title: ""
+  date: 2026-12-15T14:46:22.917Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.622
       hash: dffc2f5ca643a548543ba0ccc354bf758d017fed
       body: |
