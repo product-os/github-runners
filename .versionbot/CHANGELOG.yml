@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update balena/cert-manager Docker tag to v0.5.8
+      hash: 721e61098183b1bd07d98029244d3dfeb97f9a88
+      body: |
+        Update balena/cert-manager from 0.5.7 to 0.5.8
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.838
+  title: ""
+  date: 2026-12-15T21:42:55.843Z
+- commits:
     - subject: "README: point provisioning at the Fibery procedures"
       hash: e5125cfb464f05714697a56b39555c467823c487
       body: |
