@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update pre-commit hook crate-ci/typos to v1.53.0
+      hash: 4edb79f50cbf309e1bcea12cf5c68ccc96cc98d4
+      body: |
+        Update crate-ci/typos from 1.52.2 to 1.53.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.831
+  title: ""
+  date: 2026-12-15T01:44:28.165Z
+- commits:
     - subject: Update pre-commit hook igorshubovych/markdownlint-cli to v0.50.1
       hash: b6b93ca8e54dc911a4e2e1105e48c7691fa82f2e
       body: |
