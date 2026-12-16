@@ -1,4 +1,19 @@
 - commits:
+    - subject: Move tag-sidecar to bash:alpine3.22
+      hash: 228de529855f038e508b3177101914dca5a443b8
+      body: |
+        Use the same pinned image as upsert-dns.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 0.23.848
+  title: ""
+  date: 2026-12-16T15:22:33.046Z
+- commits:
     - subject: Give the sidecars their own debug switch
       hash: 35d13f00e48d58e91ad64b7539ca463bb878fd0d
       body: |
