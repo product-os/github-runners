@@ -1,4 +1,21 @@
 - commits:
+    - subject: Give the sidecars their own debug switch
+      hash: 35d13f00e48d58e91ad64b7539ca463bb878fd0d
+      body: |
+        tag-sidecar and upsert-dns now trace only when SIDECAR_DEBUG is set,
+        not VERBOSE. Their curl calls read credentials from a config on stdin
+        instead of the command line.
+      footer:
+        Change-type: patch
+        change-type: patch
+        Signed-off-by: Kyle Harding <kyle@balena.io>
+        signed-off-by: Kyle Harding <kyle@balena.io>
+      author: Kyle Harding
+      nested: []
+  version: 0.23.847
+  title: ""
+  date: 2026-12-16T15:13:46.864Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.624
       hash: 2585bb384719018e2f06f5995e4ca077c1a4d40b
       body: |
