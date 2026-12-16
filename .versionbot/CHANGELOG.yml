@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update registry:3.1.4 Docker digest to 41d26af
+      hash: d215a0b1458485fd15cea677f80b1cdd5edf8867
+      body: |
+        Update registry
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.844
+  title: ""
+  date: 2026-12-16T08:55:02.759Z
+- commits:
     - subject: Update ghcr.io/balena-io/logs-to-vector Docker tag to v1.10.58
       hash: cdffd0400c87e9bf3877c5cf62a8562d3219da5f
       body: |
