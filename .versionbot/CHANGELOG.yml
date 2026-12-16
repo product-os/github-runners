@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update ghcr.io/balena-io/logs-to-vector Docker tag to v1.10.58
+      hash: cdffd0400c87e9bf3877c5cf62a8562d3219da5f
+      body: |
+        Update ghcr.io/balena-io/logs-to-vector from 1.10.57 to 1.10.58
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.843
+  title: ""
+  date: 2026-12-16T07:37:35.438Z
+- commits:
     - subject: Update registry:3.1.4 Docker digest to f7f2ef4
       hash: 064d308433dd337dbed080eee58c65e8a50c37b3
       body: |
