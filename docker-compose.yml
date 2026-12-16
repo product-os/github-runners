@@ -268,7 +268,7 @@ services:
   # .. sends logs to log-aggregator in product-os namespace over AWS/VPC peering link
   logs-to-vector:
     # FIXME: switch to ghcr.io or implement registry-proxy tag listing for updates
-    image: ghcr.io/balena-io/logs-to-vector:1.10.57@sha256:a3d7e34ac1339d0777de852ef7f9ce5b936e48b75207d052937d1d68c32a62da
+    image: ghcr.io/balena-io/logs-to-vector:1.10.58@sha256:60f27c05aa3265cb8b4c42a02ddc104b0c2a22c96a76dce545d56ce540c8e368
     restart: unless-stopped
     environment:
       LOG: warn
