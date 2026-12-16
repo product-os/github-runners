@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.25
+      hash: 987fc6132b0851acfc4ee4888cc3239310905a5b
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.24 to 3.5.25
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update alpine:3.25 Docker digest to 5cae533
+              hash: d7c09ccf519e95d204b0b7fe54da15a851cf8a73
+              body: |
+                Update alpine
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.25
+          title: ""
+          date: 2026-12-16T03:08:22.242Z
+  version: 0.23.841
+  title: ""
+  date: 2026-12-16T04:41:11.685Z
+- commits:
     - subject: Update ghcr.io/balena-io/logs-to-vector Docker tag to v1.10.57
       hash: 67119459f3abc766ecca6c0d6f3d1cad8cc54e86
       body: |
