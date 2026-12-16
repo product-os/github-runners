@@ -1,4 +1,56 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.28
+      hash: 158629688f9755c128a998b2a617182adba006f5
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.25 to 3.5.28
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update registry:3.1.4 Docker digest to 41d26af
+              hash: 098797f7dd5bf7235089a4fac9c3e2072bd14f1f
+              body: |
+                Update registry
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.28
+          title: ""
+          date: 2026-12-16T09:26:27.863Z
+        - commits:
+            - subject: Update registry:3.1.4 Docker digest to f7f2ef4
+              hash: 442abec84f7e7e07bf3868c74178a2eee8ebbca6
+              body: |
+                Update registry
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.27
+          title: ""
+          date: 2026-12-16T07:15:01.368Z
+        - commits:
+            - subject: Update alpine:3.25 Docker digest to deacde4
+              hash: 118e4316954e2ef9295a911fc0945878d1073974
+              body: |
+                Update alpine
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.26
+          title: ""
+          date: 2026-12-16T06:03:45.392Z
+  version: 0.23.845
+  title: ""
+  date: 2026-12-16T09:55:56.118Z
+- commits:
     - subject: Update registry:3.1.4 Docker digest to 41d26af
       hash: d215a0b1458485fd15cea677f80b1cdd5edf8867
       body: |
