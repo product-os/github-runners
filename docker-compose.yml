@@ -149,14 +149,14 @@ services:
           which jq || apk add jq --no-cache
 
           device_id="$(balena_api \
-            "${BALENA_API_URL}/v6/device?\$filter=uuid%20eq%20'${BALENA_DEVICE_UUID}'" | jq -r .d[].id)"
+            "${BALENA_API_URL}/v7/device(uuid='${BALENA_DEVICE_UUID}')" | jq -r .d[].id)"
 
           myip="$(curl_with_opts https://ipinfo.io/ip)"
 
           flat_json="$(get_robot | jq -rc --arg ip "${myip}" '.[].server | select(.server_ip==$ip)' | sed 's/"/\\"/g')"
 
           if [[ -n $flat_json ]]; then
-              balena_api "${BALENA_API_URL}/v6/device_tag" \
+              balena_api "${BALENA_API_URL}/v7/device_tag" \
                 --data "{\"device\":\"${device_id}\",\"tag_key\":\"hetzner-robot\",\"value\":\"${flat_json}\"}"
           fi
 
