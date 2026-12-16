@@ -1,4 +1,64 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.624
+      hash: 2585bb384719018e2f06f5995e4ca077c1a4d40b
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.623 to 6.12.624
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "runner: Verify kubectl against pinned SHA-256s"
+              hash: 02db5657861a77b7c70c149fa6fbc7a3e4525f14
+              body: >
+                Split the checksum lookup out of eget-verified into
+                pinned-sha256 so a
+
+                direct URL download can use the same pins file. The kubectl
+                stage now
+
+                passes the pinned SHA-256 for its version and architecture to
+                eget, and
+
+                fails when no pin exists.
+
+
+                Renovate does not update the kubectl pins, so a version bump
+                fails the
+
+                build until the matching pins are added from dl.k8s.io. GitHub
+                tags now
+
+                wait the same minimum release age as GitHub releases.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Pin pre-commit hook revisions to commit SHAs
+              hash: 31976e3fc4f5a2e57b4b4707652f054022c14b0a
+              body: >
+                Each rev is the commit its current tag points to, with the tag
+                in a
+
+                "frozen" comment so Renovate keeps updating it.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: self-hosted-runners-6.12.624
+          title: ""
+          date: 2026-12-16T13:17:12.200Z
+  version: 0.23.846
+  title: ""
+  date: 2026-12-16T13:44:19.651Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.28
       hash: 158629688f9755c128a998b2a617182adba006f5
       body: |
