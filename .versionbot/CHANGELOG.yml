@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update registry:3.1.4 Docker digest to 5899cc9
+      hash: 6dafd911149d32e468eedbd48b038c9104e03865
+      body: |
+        Update registry
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.858
+  title: ""
+  date: 2026-12-17T21:39:38.107Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.32
       hash: 869b21745e3792c7bff202894b3d6b4fa244c25f
       body: |
