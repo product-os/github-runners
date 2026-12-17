@@ -1,4 +1,59 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.29
+      hash: fed90d792c2cef90fee78a9327c5b03ad03f86ee
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.28 to 3.5.29
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Filter TAP traffic by guest source address
+              hash: a94c51713d3f84dde8b91572530f13ad2548e96d
+              body: >
+                Drop packets from the TAP device whose source is not the guest
+                IP as
+
+                the first FORWARD and INPUT rules. Some host kernels have no raw
+
+                table, so the drop lives in the filter table.
+
+
+                Scope the FORWARD state accept to return traffic from the host
+
+                interface, so every guest packet goes through the service allow
+                list
+
+                and the private-range drops.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: Pin pre-commit hooks to commit SHAs
+              hash: d5892134a6cc1475be3bdb411ada97ee605f36e2
+              body: >
+                Use the `# frozen: <tag>` format that `pre-commit autoupdate
+                --freeze`
+
+                writes, which Renovate keeps when it updates a rev.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: github-runner-vm-3.5.29
+          title: ""
+          date: 2026-12-17T00:30:24.064Z
+  version: 0.23.849
+  title: ""
+  date: 2026-12-17T00:55:57.326Z
+- commits:
     - subject: Move tag-sidecar to bash:alpine3.22
       hash: 228de529855f038e508b3177101914dca5a443b8
       body: |
