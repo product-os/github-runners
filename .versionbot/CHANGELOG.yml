@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update balena/cert-manager Docker tag to v0.5.9
+      hash: f56e93ca38eb453c1645fbcb842d0f46c8041ae9
+      body: |
+        Update balena/cert-manager from 0.5.8 to 0.5.9
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.856
+  title: ""
+  date: 2026-12-17T19:48:22.678Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.628
       hash: 91a650649aa594a9299fd3c86be6c53943efa7e4
       body: |
