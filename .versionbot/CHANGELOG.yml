@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.32
+      hash: 869b21745e3792c7bff202894b3d6b4fa244c25f
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.31 to 3.5.32
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/github-runner-kernel Docker tag to v0.6.35
+              hash: 2e5639c5f3d679f70bb371a49085dc85015410c6
+              body: >
+                Update ghcr.io/product-os/github-runner-kernel from 0.6.34 to
+                0.6.35
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update dependency gregkh/linux to v6.1.195
+                      hash: bf8db9b4b7df800e30078f290f3b21c285743a30
+                      body: |
+                        Update gregkh/linux from 6.1.193 to 6.1.195
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: github-runner-kernel-0.6.35
+                  title: ""
+                  date: 2026-12-17T18:05:42.362Z
+          version: github-runner-vm-3.5.32
+          title: ""
+          date: 2026-12-17T19:27:09.811Z
+  version: 0.23.857
+  title: ""
+  date: 2026-12-17T20:42:21.859Z
+- commits:
     - subject: Update balena/cert-manager Docker tag to v0.5.9
       hash: f56e93ca38eb453c1645fbcb842d0f46c8041ae9
       body: |
