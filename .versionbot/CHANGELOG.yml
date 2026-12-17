@@ -1,4 +1,82 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.628
+      hash: 91a650649aa594a9299fd3c86be6c53943efa7e4
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.627 to 6.12.628
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "runner: Remove the App key file at its configured path"
+              hash: cdefec87ee30d01493deb89dc12aeef130031d3d
+              body: >
+                The register exit trap and the runner service start removed only
+
+                /tmp/private.pem. A key file set with
+                ACTIONS_RUNNER_PRIVATE_KEY_FILE
+
+                stayed on disk when the token helper did not read it.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: "runner: Pass the GitHub token header to curl on stdin"
+              hash: de9f1819f00114999323456c6d38d96be5b4faba
+              body: >
+                register and unregister passed the token in a curl -H argument,
+                so it
+
+                was visible in the process command line. Both now send the
+                header on
+
+                stdin with -H @-.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+            - subject: "runner: Move GitHub token lookup into a shared helper"
+              hash: d37927cb4a3e09fedd50aa178195b9d7b3a2aa5b
+              body: >
+                register and unregister each carried a copy of the token-source
+                loop
+
+                and get_app_token. Both now call
+                /etc/s6-overlay/scripts/github-token,
+
+                which prints the token on stdout and logs to stderr.
+
+
+                The helper decodes ACTIONS_RUNNER_APP_KEY_B64 in memory instead
+                of
+
+                writing it to the key file path, so a later call can decode it
+                again.
+
+                It runs go-github-apps without -export, so the tool output is no
+
+                longer passed to eval.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Kyle Harding <kyle@balena.io>
+                signed-off-by: Kyle Harding <kyle@balena.io>
+              author: Kyle Harding
+              nested: []
+          version: self-hosted-runners-6.12.628
+          title: ""
+          date: 2026-12-17T15:41:22.555Z
+  version: 0.23.855
+  title: ""
+  date: 2026-12-17T16:43:47.662Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.31
       hash: 131f329086def8005a9e977b2491dc257f7e72b9
       body: |
