@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.33
+      hash: 65f5363737aca010e3f064661b72d0235ac41431
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.32 to 3.5.33
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update registry:3.1.4 Docker digest to 5899cc9
+              hash: fe608a21022112e992a294dfbbb414f0b2528416
+              body: |
+                Update registry
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.33
+          title: ""
+          date: 2026-12-17T22:09:48.781Z
+  version: 0.23.859
+  title: ""
+  date: 2026-12-17T22:43:03.683Z
+- commits:
     - subject: Update registry:3.1.4 Docker digest to 5899cc9
       hash: 6dafd911149d32e468eedbd48b038c9104e03865
       body: |
