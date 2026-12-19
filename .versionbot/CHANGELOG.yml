@@ -1,4 +1,44 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.35
+      hash: b29c22ce99f76d71f189a2acbaf6aec38b5fd4d9
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.34 to 3.5.35
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update ghcr.io/product-os/github-runner-kernel Docker tag to v0.6.36
+              hash: 36b66ceb5562494978729c64e080d4b900d0eb45
+              body: >
+                Update ghcr.io/product-os/github-runner-kernel from 0.6.35 to
+                0.6.36
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: Update debian:bookworm-slim Docker digest to 8fc2319
+                      hash: 8fb06e21ffe2a439be905454397d485bff724b2d
+                      body: |
+                        Update debian
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                      author: balena-renovate[bot]
+                      nested: []
+                  version: github-runner-kernel-0.6.36
+                  title: ""
+                  date: 2026-12-19T02:56:43.934Z
+          version: github-runner-vm-3.5.35
+          title: ""
+          date: 2026-12-19T04:08:59.212Z
+  version: 0.23.863
+  title: ""
+  date: 2026-12-19T04:39:22.196Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.34
       hash: d79d89378e945732d182049e08927375b3e34bf4
       body: |
