@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.36
+      hash: df68129387565cc17b78891fe649a7ac9680b362
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.35 to 3.5.36
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update golang:1.27.5 Docker digest to 6d027ef
+              hash: 509abd4869e9deed04e0d81c4455531dc8a11003
+              body: |
+                Update golang
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.36
+          title: ""
+          date: 2026-12-19T08:11:22.889Z
+  version: 0.23.864
+  title: ""
+  date: 2026-12-19T08:46:39.214Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.35
       hash: b29c22ce99f76d71f189a2acbaf6aec38b5fd4d9
       body: |
