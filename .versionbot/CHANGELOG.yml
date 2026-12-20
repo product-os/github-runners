@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.633
+      hash: 142119419788046cf36dab302fecc2f26329e95e
+      body: |
+        Update ghcr.io/product-os/self-hosted-runners from 6.12.632 to 6.12.633
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update dependency mikefarah/yq to v4.55.1
+              hash: aab18e41008b2ba81d8f29aad30ea0d09a3ff6a7
+              body: |
+                Update mikefarah/yq from 4.54.3 to 4.55.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: self-hosted-runners-6.12.633
+          title: ""
+          date: 2026-12-20T04:52:45.196Z
+  version: 0.23.869
+  title: ""
+  date: 2026-12-20T05:39:33.587Z
+- commits:
     - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.38
       hash: 0c55eaf0a9074ff27fbef517ef2c404bac98468a
       body: |
