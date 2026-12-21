@@ -122,42 +122,42 @@ services:
       - |
           set -eu
 
-          case ${SIDECAR_DEBUG,,} in
+          case $${SIDECAR_DEBUG,,} in
             true|1|y|yes|on)
               set -x
               ;;
           esac
 
-          [[ $ENABLED == 'true' ]] || exit
+          [[ $$ENABLED == 'true' ]] || exit
 
           curl_with_opts() {
-              curl --fail --silent --retry 3 --connect-timeout 3 --compressed "$@"
+              curl --fail --silent --retry 3 --connect-timeout 3 --compressed "$$@"
           }
 
           # The credentials reach curl on stdin as a config file, so xtrace does not print them.
           balena_api() {
               jq -rn '"header = \("Authorization: Bearer " + env.BALENA_API_KEY | @json)"' \
-                | curl_with_opts --config - -H "Content-Type: application/json" "$@"
+                | curl_with_opts --config - -H "Content-Type: application/json" "$$@"
           }
 
           function get_robot() {
               jq -rn '"user = \(env.ROBOT_USER + ":" + env.ROBOT_PASS | @json)"' \
-                | curl_with_opts --config - "${ROBOT_API}"
+                | curl_with_opts --config - "$${ROBOT_API}"
           }
 
           which curl || apk add curl --no-cache
           which jq || apk add jq --no-cache
 
-          device_id="$(balena_api \
-            "${BALENA_API_URL}/v7/device(uuid='${BALENA_DEVICE_UUID}')" | jq -r .d[].id)"
+          device_id="$$(balena_api \
+            "$${BALENA_API_URL}/v7/device(uuid='$${BALENA_DEVICE_UUID}')" | jq -r .d[].id)"
 
-          myip="$(curl_with_opts https://ipinfo.io/ip)"
+          myip="$$(curl_with_opts https://ipinfo.io/ip)"
 
-          flat_json="$(get_robot | jq -rc --arg ip "${myip}" '.[].server | select(.server_ip==$ip)' | sed 's/"/\\"/g')"
+          flat_json="$$(get_robot | jq -rc --arg ip "$${myip}" '.[].server | select(.server_ip==$$ip)' | sed 's/"/\\"/g')"
 
-          if [[ -n $flat_json ]]; then
-              balena_api "${BALENA_API_URL}/v7/device_tag" \
-                --data "{\"device\":\"${device_id}\",\"tag_key\":\"hetzner-robot\",\"value\":\"${flat_json}\"}"
+          if [[ -n $$flat_json ]]; then
+              balena_api "$${BALENA_API_URL}/v7/device_tag" \
+                --data "{\"device\":\"$${device_id}\",\"tag_key\":\"hetzner-robot\",\"value\":\"$${flat_json}\"}"
           fi
 
     environment:
@@ -182,7 +182,7 @@ services:
       - |
           set -eu
 
-          case ${ENABLED,,} in
+          case $${ENABLED,,} in
             true|1|y|yes|on)
               ;;
             *)
@@ -190,7 +190,7 @@ services:
               ;;
           esac
 
-          case ${SIDECAR_DEBUG,,} in
+          case $${SIDECAR_DEBUG,,} in
             true|1|y|yes|on)
               set -x
               ;;
@@ -199,63 +199,63 @@ services:
           esac
 
           curl_with_opts() {
-            curl --fail --silent --retry 3 --connect-timeout 3 --compressed "$@"
+            curl --fail --silent --retry 3 --connect-timeout 3 --compressed "$$@"
           }
 
           # The token reaches curl on stdin as a config file, so xtrace does not print it.
           cf_api() {
             jq -rn '"header = \("Authorization: Bearer " + env.CLOUDFLARE_API_TOKEN | @json)"' \
-              | curl_with_opts --config - -H "Content-Type:application/json" "$@"
+              | curl_with_opts --config - -H "Content-Type:application/json" "$$@"
           }
 
           put_dns_record() {
-            local _zone_id="${1}"
-            local _type="${2:-A}"
-            local _name="${3}"
-            local _content="${4}"
-            local _comment="${5:-Added by upsert-dns for remote ${SUBDOMAIN}}"
+            local _zone_id="$${1}"
+            local _type="$${2:-A}"
+            local _name="$${3}"
+            local _content="$${4}"
+            local _comment="$${5:-Added by upsert-dns for remote $${SUBDOMAIN}}"
 
-            cf_api "https://api.cloudflare.com/client/v4/zones/${_zone_id}/dns_records" \
-                --data "{\"type\":\"${_type}\",\"name\":\"${_name}\",\"content\":\"${_content}\",\"ttl\":120,\"priority\":10,\"proxied\":false,\"comment\":\"${_comment}\"}"
+            cf_api "https://api.cloudflare.com/client/v4/zones/$${_zone_id}/dns_records" \
+                --data "{\"type\":\"$${_type}\",\"name\":\"$${_name}\",\"content\":\"$${_content}\",\"ttl\":120,\"priority\":10,\"proxied\":false,\"comment\":\"$${_comment}\"}"
           }
 
           command -v curl || apk add curl --no-cache
           command -v jq || apk add jq --no-cache
           command -v dig || apk add bind-tools --no-cache
 
-          ipv4="$(curl_with_opts https://v4.api.ipinfo.io/ip || true)"
-          ipv6="$(curl_with_opts https://v6.api.ipinfo.io/ip || true)"
+          ipv4="$$(curl_with_opts https://v4.api.ipinfo.io/ip || true)"
+          ipv6="$$(curl_with_opts https://v6.api.ipinfo.io/ip || true)"
 
-          if [[ -z "${ipv4}" && -z "${ipv6}" ]]; then
+          if [[ -z "$${ipv4}" && -z "$${ipv6}" ]]; then
             echo "Error: Failed to retrieve both IPv4 and IPv6 addresses. Please check network connectivity." >&2
             exit 1
           fi
 
           if cf_api "https://api.cloudflare.com/client/v4/user/tokens/verify"; then
-              zone_id="$(cf_api "https://api.cloudflare.com/client/v4/zones?name=${CLOUDFLARE_DNS_ZONE}&status=active" | jq -r '.result[].id')"
+              zone_id="$$(cf_api "https://api.cloudflare.com/client/v4/zones?name=$${CLOUDFLARE_DNS_ZONE}&status=active" | jq -r '.result[].id')"
           fi
 
-          if [[ -z "${zone_id}" ]]; then
-            echo "Error: Failed to resolve zone ID for ${CLOUDFLARE_DNS_ZONE}" >&2
+          if [[ -z "$${zone_id}" ]]; then
+            echo "Error: Failed to resolve zone ID for $${CLOUDFLARE_DNS_ZONE}" >&2
             exit 1
           fi
 
-          if [[ $(echo "${zone_id}" | wc -l) -gt 1 ]]; then
-            echo "Error: Multiple zone IDs found for ${CLOUDFLARE_DNS_ZONE}. Please check your Cloudflare account." >&2
+          if [[ $$(echo "$${zone_id}" | wc -l) -gt 1 ]]; then
+            echo "Error: Multiple zone IDs found for $${CLOUDFLARE_DNS_ZONE}. Please check your Cloudflare account." >&2
             exit 1
           fi
 
-          dns_name="${BALENA_DEVICE_UUID::7}.${SUBDOMAIN}"
+          dns_name="$${BALENA_DEVICE_UUID::7}.$${SUBDOMAIN}"
 
-          if [[ -n "${ipv4}" ]] && [[ -z "$(dig +short A "${dns_name}.${CLOUDFLARE_DNS_ZONE}")" ]]; then
-            if ! put_dns_record "${zone_id}" "A" "${dns_name}" "${ipv4}"; then
-              echo "Error: Failed to create A record for ${dns_name}.${CLOUDFLARE_DNS_ZONE} with IP ${ipv4}" >&2
+          if [[ -n "$${ipv4}" ]] && [[ -z "$$(dig +short A "$${dns_name}.$${CLOUDFLARE_DNS_ZONE}")" ]]; then
+            if ! put_dns_record "$${zone_id}" "A" "$${dns_name}" "$${ipv4}"; then
+              echo "Error: Failed to create A record for $${dns_name}.$${CLOUDFLARE_DNS_ZONE} with IP $${ipv4}" >&2
             fi
           fi
 
-          if [[ -n "${ipv6}" ]] && [[ -z "$(dig +short AAAA "${dns_name}.${CLOUDFLARE_DNS_ZONE}")" ]]; then
-            if ! put_dns_record "${zone_id}" "AAAA" "${dns_name}" "${ipv6}"; then
-              echo "Error: Failed to create AAAA record for ${dns_name}.${CLOUDFLARE_DNS_ZONE} with IP ${ipv6}" >&2
+          if [[ -n "$${ipv6}" ]] && [[ -z "$$(dig +short AAAA "$${dns_name}.$${CLOUDFLARE_DNS_ZONE}")" ]]; then
+            if ! put_dns_record "$${zone_id}" "AAAA" "$${dns_name}" "$${ipv6}"; then
+              echo "Error: Failed to create AAAA record for $${dns_name}.$${CLOUDFLARE_DNS_ZONE} with IP $${ipv6}" >&2
             fi
           fi
 
