@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update registry Docker tag to v3.1.5
+      hash: 0d587ef2b2d03bbc088a45c6113eb05be571c678
+      body: |
+        Update registry from 3.1.4 to 3.1.5
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 0.23.871
+  title: ""
+  date: 2026-12-22T03:39:19.950Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.634
       hash: 0e8060cc814d0d244f76e81b27325e95250ada8b
       body: |
