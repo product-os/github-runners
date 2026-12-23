@@ -43,7 +43,7 @@ services:
 
   runner-container-1:
     <<: *runner-container
-    image: ghcr.io/product-os/self-hosted-runners:6.12.637-noble@sha256:def004bf4e5343ea8d64aaf4665632ba866f37449fce33d42409744aaffabe3e
+    image: ghcr.io/product-os/self-hosted-runners:6.12.638-noble@sha256:4f297622cf696d2b3297252a5c3426ae73359ceef99c9c4d1985e668ce396a47
     volumes:
       # Use a volume for the runner root filesystem
       # See https://github.com/product-os/self-hosted-runners/pull/501
