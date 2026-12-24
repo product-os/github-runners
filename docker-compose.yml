@@ -51,31 +51,31 @@ services:
 
   runner-noble-1:
     <<: *runner-vm
-    image: ghcr.io/product-os/github-runner-vm:3.5.40-noble@sha256:d5f4e9dda34b1a857c2c0f012e0d65d2491f8b08c1f70bb002e8a7625988399d
+    image: ghcr.io/product-os/github-runner-vm:3.5.41-noble@sha256:d6bdaad7c6fb79e7e3b5e15f9133b365a033e81029a5c5c738d745271dbe53d9
 
   runner-noble-2:
     <<: *runner-vm
-    image: ghcr.io/product-os/github-runner-vm:3.5.40-noble@sha256:d5f4e9dda34b1a857c2c0f012e0d65d2491f8b08c1f70bb002e8a7625988399d
+    image: ghcr.io/product-os/github-runner-vm:3.5.41-noble@sha256:d6bdaad7c6fb79e7e3b5e15f9133b365a033e81029a5c5c738d745271dbe53d9
 
   runner-noble-3:
     <<: *runner-vm
-    image: ghcr.io/product-os/github-runner-vm:3.5.40-noble@sha256:d5f4e9dda34b1a857c2c0f012e0d65d2491f8b08c1f70bb002e8a7625988399d
+    image: ghcr.io/product-os/github-runner-vm:3.5.41-noble@sha256:d6bdaad7c6fb79e7e3b5e15f9133b365a033e81029a5c5c738d745271dbe53d9
 
   runner-noble-4:
     <<: *runner-vm
-    image: ghcr.io/product-os/github-runner-vm:3.5.40-noble@sha256:d5f4e9dda34b1a857c2c0f012e0d65d2491f8b08c1f70bb002e8a7625988399d
+    image: ghcr.io/product-os/github-runner-vm:3.5.41-noble@sha256:d6bdaad7c6fb79e7e3b5e15f9133b365a033e81029a5c5c738d745271dbe53d9
 
   runner-noble-5:
     <<: *runner-vm
-    image: ghcr.io/product-os/github-runner-vm:3.5.40-noble@sha256:d5f4e9dda34b1a857c2c0f012e0d65d2491f8b08c1f70bb002e8a7625988399d
+    image: ghcr.io/product-os/github-runner-vm:3.5.41-noble@sha256:d6bdaad7c6fb79e7e3b5e15f9133b365a033e81029a5c5c738d745271dbe53d9
 
   runner-noble-6:
     <<: *runner-vm
-    image: ghcr.io/product-os/github-runner-vm:3.5.40-noble@sha256:d5f4e9dda34b1a857c2c0f012e0d65d2491f8b08c1f70bb002e8a7625988399d
+    image: ghcr.io/product-os/github-runner-vm:3.5.41-noble@sha256:d6bdaad7c6fb79e7e3b5e15f9133b365a033e81029a5c5c738d745271dbe53d9
 
   runner-noble-7:
     <<: *runner-vm
-    image: ghcr.io/product-os/github-runner-vm:3.5.40-noble@sha256:d5f4e9dda34b1a857c2c0f012e0d65d2491f8b08c1f70bb002e8a7625988399d
+    image: ghcr.io/product-os/github-runner-vm:3.5.41-noble@sha256:d6bdaad7c6fb79e7e3b5e15f9133b365a033e81029a5c5c738d745271dbe53d9
 
   # https://distribution.github.io/distribution/recipes/mirror/
   registry-cache:
