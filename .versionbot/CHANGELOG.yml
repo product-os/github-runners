@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update ghcr.io/product-os/github-runner-vm Docker tag to v3.5.41
+      hash: 17099a1dfadafe556fab6d1f99b95af713998727
+      body: |
+        Update ghcr.io/product-os/github-runner-vm from 3.5.40 to 3.5.41
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update dependency firecracker-microvm/firecracker to v1.19.0
+              hash: 3fa5d439b11d1cd37314c2f548d887ebe6809be6
+              body: |
+                Update firecracker-microvm/firecracker from 1.18.0 to 1.19.0
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: github-runner-vm-3.5.41
+          title: ""
+          date: 2026-12-24T18:14:18.629Z
+  version: 0.23.881
+  title: ""
+  date: 2026-12-24T18:41:36.188Z
+- commits:
     - subject: Update ghcr.io/product-os/self-hosted-runners Docker tag to v6.12.641
       hash: e75263fa087aab192ffa7438569602fea8f8aac3
       body: |
